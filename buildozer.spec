@@ -13,6 +13,7 @@ fullscreen = 1
 android.permissions = INTERNET
 android.api = 35
 android.minapi = 24
+android.build_tools_version = 35.0.0
 android.archs = arm64-v8a,armeabi-v7a
 android.allow_backup = True
 
