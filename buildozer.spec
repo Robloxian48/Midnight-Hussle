@@ -16,6 +16,7 @@ android.minapi = 24
 android.build_tools_version = 35.0.0
 android.archs = arm64-v8a,armeabi-v7a
 android.allow_backup = True
+p4a.branch = v2024.01.21
 
 [buildozer]
 log_level = 2
